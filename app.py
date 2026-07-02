@@ -412,10 +412,8 @@ elif st.session_state.pagina == 2:
     st.radio(
         "Seleccione el grupo de puesto",
         [
-            "Operario / Auxiliar",
-            "Contribuidor individual",
-            "Mando medio",
-            "Gerencia alta"
+            "Operario",
+            "Administrativo"
         ],
         key="grupo_puesto_widget",
     )
